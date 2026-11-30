@@ -7272,7 +7272,7 @@
         "label": "Extra interlayer wipe layers",
         "minimum_value": "0",
         "settable_globally": "true",
-        "settable_per_extruder": "false",
+        "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "false",
         "type": "coInt",

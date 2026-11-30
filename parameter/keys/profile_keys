@@ -220,6 +220,7 @@ wipe_tower_extra_spacing
 wipe_tower_extruder
 wiping_volumes_extruders
 wipe_tower_bridging
+wipe_tower_extra_interlayer_wipe_layers
 single_extruder_multi_material_priming
 wipe_tower_rotation_angle
 tree_support_branch_distance_organic
