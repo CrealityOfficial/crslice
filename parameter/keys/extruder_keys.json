@@ -3,6 +3,8 @@
         "default_filament_profile",
         "deretraction_speed",
         "extruder_colour",
+        "default_nozzle_volume_type",
+        "extruder_type",
         "extruder_offset",
         "long_retractions_when_cut",
         "max_layer_height",

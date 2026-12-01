@@ -407,7 +407,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s"
     },
     "brim_ears": {
@@ -521,7 +521,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "true",
         "settable_per_meshgroup": "false",
-        "type": "coInt",
+        "type": "coInts",
         "unit": ""
     },
     "change_extrusion_role_gcode": {
@@ -818,7 +818,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "true",
         "settable_per_meshgroup": "false",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s²"
     },
     "default_filament_colour": {
@@ -869,6 +869,24 @@
         "settable_per_meshgroup": "false",
         "type": "coFloat",
         "unit": "mm/s"
+    },
+    "default_nozzle_volume_type": {
+        "default_value": "Standard",
+        "description": "",
+        "enabled": "true",
+        "label": "",
+        "options": {
+            "Standard": "Standard",
+            "High Flow": "High Flow",
+            "Hybrid": "Hybrid",
+            "TPU High Flow": "TPU High Flow"
+        },
+        "settable_globally": "true",
+        "settable_per_extruder": "false",
+        "settable_per_mesh": "false",
+        "settable_per_meshgroup": "false",
+        "type": "coEnums",
+        "unit": ""
     },
     "default_print_profile": {
         "default_value": "",
@@ -1097,7 +1115,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coBool",
+        "type": "coBools",
         "unit": ""
     },
     "enable_pressure_advance": {
@@ -1371,6 +1389,34 @@
         "settable_per_meshgroup": "false",
         "type": "coPoints",
         "unit": "mm"
+    },
+    "extruder_type": {
+        "default_value": "Direct Drive",
+        "description": "",
+        "enabled": "true",
+        "label": "",
+        "options": {
+            "Direct Drive": "Direct Drive",
+            "Bowden": "Bowden"
+        },
+        "settable_globally": "true",
+        "settable_per_extruder": "false",
+        "settable_per_mesh": "false",
+        "settable_per_meshgroup": "false",
+        "type": "coEnums",
+        "unit": ""
+    },
+    "extruder_variant_list": {
+        "default_value": "\"Direct Drive Standard\"",
+        "description": "",
+        "enabled": "true",
+        "label": "",
+        "settable_globally": "true",
+        "settable_per_extruder": "false",
+        "settable_per_mesh": "false",
+        "settable_per_meshgroup": "false",
+        "type": "coStrings",
+        "unit": ""
     },
     "fan_cooling_layer_time": {
         "default_value": "60",
@@ -2479,7 +2525,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s"
     },
     "gcode_add_line_number": {
@@ -2824,7 +2870,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "true",
         "settable_per_meshgroup": "false",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s²"
     },
     "initial_layer_infill_speed": {
@@ -2837,7 +2883,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "false",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s"
     },
     "initial_layer_jerk": {
@@ -2864,7 +2910,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "false",
-        "type": "coFloatOrPercent",
+        "type": "coFloatsOrPercents",
         "unit": "mm or %"
     },
     "initial_layer_min_bead_width": {
@@ -2903,7 +2949,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "false",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s"
     },
     "initial_layer_travel_speed": {
@@ -2929,7 +2975,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "true",
         "settable_per_meshgroup": "false",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s²"
     },
     "inner_wall_jerk": {
@@ -2956,7 +3002,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloatOrPercent",
+        "type": "coFloatsOrPercents",
         "unit": "mm or %"
     },
     "inner_wall_speed": {
@@ -2969,7 +3015,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s"
     },
     "interface_shells": {
@@ -3086,7 +3132,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloatOrPercent",
+        "type": "coFloatsOrPercents",
         "unit": "mm/s or %"
     },
     "internal_solid_infill_acceleration": {
@@ -3113,7 +3159,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloatOrPercent",
+        "type": "coFloatsOrPercents",
         "unit": "mm or %"
     },
     "internal_solid_infill_pattern": {
@@ -3148,7 +3194,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s"
     },
     "ironing_angle": {
@@ -3300,7 +3346,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "true",
         "settable_per_meshgroup": "false",
-        "type": "coFloatOrPercent",
+        "type": "coFloatsOrPercents",
         "unit": "mm or %"
     },
     "long_retractions_when_cut": {
@@ -3773,7 +3819,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "false",
-        "type": "coInt",
+        "type": "coFloat",
         "unit": ""
     },
     "min_bead_width": {
@@ -4056,7 +4102,7 @@
         "settable_per_extruder": "false",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "false",
-        "type": "coEnum",
+        "type": "coEnums",
         "unit": ""
     },
     "nozzle_variant_diameters": {
@@ -4116,7 +4162,7 @@
         "settable_per_extruder": "false",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "false",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm³"
     },
     "only_one_wall_first_layer": {
@@ -4207,7 +4253,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "true",
         "settable_per_meshgroup": "false",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s²"
     },
     "outer_wall_jerk": {
@@ -4234,7 +4280,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloatOrPercent",
+        "type": "coFloatsOrPercents",
         "unit": "mm or %"
     },
     "outer_wall_speed": {
@@ -4247,7 +4293,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s"
     },
     "overhang_1_4_speed": {
@@ -4260,7 +4306,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloatOrPercent",
+        "type": "coFloatsOrPercents",
         "unit": "mm/s or %"
     },
     "overhang_2_4_speed": {
@@ -4273,7 +4319,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloatOrPercent",
+        "type": "coFloatsOrPercents",
         "unit": "mm/s or %"
     },
     "overhang_3_4_speed": {
@@ -4286,7 +4332,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloatOrPercent",
+        "type": "coFloatsOrPercents",
         "unit": "mm/s or %"
     },
     "overhang_4_4_speed": {
@@ -4299,7 +4345,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloatOrPercent",
+        "type": "coFloatsOrPercents",
         "unit": "mm/s or %"
     },
     "overhang_totally_speed": {
@@ -4312,7 +4358,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloatOrPercent",
+        "type": "coFloatsOrPercents",
         "unit": "mm/s or %"
     },
     "overhang_fan_speed": {
@@ -4445,7 +4491,7 @@
         "settable_per_extruder": "false",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "false",
-        "type": "coPoints",
+        "type": "coString",
         "unit": ""
     },
     "post_process": {
@@ -4705,6 +4751,18 @@
         "type": "coString",
         "unit": ""
     },
+    "print_nozzle_types": {
+        "default_value": "",
+        "description": "",
+        "enabled": "true",
+        "label": "",
+        "settable_globally": "true",
+        "settable_per_extruder": "true",
+        "settable_per_mesh": "false",
+        "settable_per_meshgroup": "false",
+        "type": "coStrings",
+        "unit": ""
+    },
     "print_order": {
         "default_value": "default",
         "description": "Print order within a single layer",
@@ -4797,6 +4855,18 @@
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "false",
         "type": "coString",
+        "unit": ""
+    },
+    "printer_nozzle_types": {
+        "default_value": "",
+        "description": "",
+        "enabled": "true",
+        "label": "",
+        "settable_globally": "true",
+        "settable_per_extruder": "false",
+        "settable_per_mesh": "false",
+        "settable_per_meshgroup": "false",
+        "type": "coStrings",
         "unit": ""
     },
     "printer_nozzle_variant": {
@@ -5709,7 +5779,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloatOrPercent",
+        "type": "coFloatsOrPercents",
         "unit": "mm/s or %"
     },
     "small_perimeter_threshold": {
@@ -5722,7 +5792,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm"
     },
     "solid_infill_direction": {
@@ -5749,7 +5819,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "true",
         "settable_per_meshgroup": "false",
-        "type": "coFloatOrPercent",
+        "type": "coFloatsOrPercents",
         "unit": "mm/s² or %"
     },
     "sparse_infill_density": {
@@ -5777,7 +5847,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloatOrPercent",
+        "type": "coFloatsOrPercents",
         "unit": "mm or %"
     },
     "sparse_infill_pattern": {
@@ -5827,7 +5897,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s"
     },
     "speed_limit_to_height": {
@@ -6204,7 +6274,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "true",
         "settable_per_meshgroup": "false",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s"
     },
     "support_interface_top_layers": {
@@ -6237,7 +6307,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "true",
         "settable_per_meshgroup": "false",
-        "type": "coFloatOrPercent",
+        "type": "coFloatsOrPercents",
         "unit": "mm or %"
     },
     "support_material_interface_fan_speed": {
@@ -6328,7 +6398,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "true",
         "settable_per_meshgroup": "false",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s"
     },
     "support_style": {
@@ -6637,7 +6707,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": ""
     },
     "top_surface_acceleration": {
@@ -6650,7 +6720,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "true",
         "settable_per_meshgroup": "false",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s²"
     },
     "top_surface_jerk": {
@@ -6677,7 +6747,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloatOrPercent",
+        "type": "coFloatsOrPercents",
         "unit": "mm or %"
     },
     "top_surface_pattern": {
@@ -6712,7 +6782,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "true",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s"
     },
     "travel_acceleration": {
@@ -6725,7 +6795,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "true",
         "settable_per_meshgroup": "false",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s²"
     },
     "travel_short_distance_acceleration": {
@@ -6738,7 +6808,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "true",
         "settable_per_meshgroup": "false",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s²"
     },
     "travel_short_distance_threshold": {
@@ -6791,7 +6861,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "false",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s"
     },
     "travel_speed_z": {
@@ -6804,7 +6874,7 @@
         "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "false",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s"
     },
     "tree_hybrid_cross_height": {
@@ -7505,7 +7575,7 @@
         "settable_per_extruder": "false",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "false",
-        "type": "coEnums",
+        "type": "coEnum",
         "unit": ""
     },
 	"cpp_version": {
@@ -7733,7 +7803,7 @@
         "settable_per_extruder": "false",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "false",
-        "type": "coFloat",
+        "type": "coFloats",
         "unit": "mm/s²"
 	}
 }

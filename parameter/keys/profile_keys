@@ -231,6 +231,7 @@ hole_to_polyhole_threshold
 hole_to_polyhole_twisted
 smooth_speed_discontinuity_area
 smooth_coefficient
+print_nozzle_types
 overhang_totally_speed
 preheat_temperature_delta
 initial_layer_travel_acceleration

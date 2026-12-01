@@ -1,6 +1,8 @@
 nozzle_diameter
 min_layer_height
 max_layer_height
+default_nozzle_volume_type
+extruder_type
 extruder_offset
 retraction_length
 z_hop
