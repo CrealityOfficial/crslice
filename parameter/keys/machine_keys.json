@@ -131,8 +131,6 @@
         "nozzle_variant_extruder_ids",
         "nozzle_variant_ids",
         "nozzle_variant_indices",
-        "default_nozzle_volume_type",
-        "extruder_type",
         "extruder_variant_list",
         "printer_nozzle_types",
         "printer_extruder_id",
