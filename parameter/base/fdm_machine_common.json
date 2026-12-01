@@ -4583,7 +4583,8 @@
         "label": "Prime tower enhance type",
         "options": {
             "cone": "cone",
-            "chamfer": "chamfer"
+            "chamfer": "chamfer",
+            "corner_rib": "corner rib"
         },
         "settable_globally": "true",
         "settable_per_extruder": "true",
