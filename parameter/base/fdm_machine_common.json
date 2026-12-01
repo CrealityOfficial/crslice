@@ -1451,6 +1451,32 @@
         "type": "coFloat",
         "unit": "s"
     },
+    "filament_adhesiveness_category": {
+        "default_value": "100",
+        "description": "filament_adhesiveness_category",
+        "enabled": "true",
+        "label": "Adhesiveness category",
+        "maximum_value": "1000",
+        "minimum_value": "0",
+        "settable_globally": "true",
+        "settable_per_extruder": "false",
+        "settable_per_mesh": "false",
+        "settable_per_meshgroup": "false",
+        "type": "coInts",
+        "unit": ""
+    },
+    "filament_allowed_nozzle_variants": {
+        "default_value": "\"\"",
+        "description": "Allowed nozzle diameter and flow type combinations, separated by semicolons. An empty value adds no nozzle specification restriction.",
+        "enabled": "true",
+        "label": "Allowed nozzle variants",
+        "settable_globally": "true",
+        "settable_per_extruder": "false",
+        "settable_per_mesh": "false",
+        "settable_per_meshgroup": "false",
+        "type": "coStrings",
+        "unit": ""
+    },
     "filament_colour": {
         "default_value": "#F2754E",
         "description": "Only used as a visual help on UI",
@@ -1746,6 +1772,18 @@
         "description": "You can put your notes regarding the filament here.",
         "enabled": "true",
         "label": "Filament notes",
+        "settable_globally": "true",
+        "settable_per_extruder": "false",
+        "settable_per_mesh": "false",
+        "settable_per_meshgroup": "false",
+        "type": "coStrings",
+        "unit": ""
+    },
+    "filament_nozzle_types": {
+        "default_value": "",
+        "description": "",
+        "enabled": "true",
+        "label": "",
         "settable_globally": "true",
         "settable_per_extruder": "false",
         "settable_per_mesh": "false",
