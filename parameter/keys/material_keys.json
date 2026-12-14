@@ -1,5 +1,6 @@
 {
     "keys": [
+        "filament_extruder_compatibility",
         "filament_allowed_nozzle_variants",
         "default_filament_colour",
         "required_nozzle_HRC",

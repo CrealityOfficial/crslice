@@ -1637,6 +1637,19 @@
         "type": "coStrings",
         "unit": ""
     },
+    "filament_extruder_compatibility": {
+        "default_value": "0",
+        "description": "Compatibility levels for each physical nozzle, encoded in three bits per nozzle. Zero allows all nozzle positions.",
+        "enabled": "true",
+        "label": "Filament nozzle compatibility",
+        "minimum_value": "0",
+        "settable_globally": "true",
+        "settable_per_extruder": "false",
+        "settable_per_mesh": "false",
+        "settable_per_meshgroup": "false",
+        "type": "coInts",
+        "unit": ""
+    },
     "filament_flow_ratio": {
         "default_value": "1",
         "description": "The material may have volumetric change after switching between molten state and crystalline state. This setting changes all extrusion flow of this filament in gcode proportionally. Recommended value range is between 0.95 and 1.05. Maybe you can tune this value to get nice flat surface when there has slight overflow or underflow",
