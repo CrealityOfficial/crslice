@@ -63,6 +63,7 @@
         "manual_filament_change",
         "material_flow_temp_graph",
 	    "nozzle_height",
+        "multi_diameter_base_variant",
         "nozzle_hrc",
         "nozzle_type",
         "nozzle_volume",

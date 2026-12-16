@@ -3979,6 +3979,18 @@
         "type": "coFloat",
         "unit": "mm"
     },
+    "multi_diameter_base_variant": {
+        "default_value": "",
+        "description": "",
+        "enabled": "true",
+        "label": "",
+        "settable_globally": "false",
+        "settable_per_extruder": "false",
+        "settable_per_mesh": "false",
+        "settable_per_meshgroup": "false",
+        "type": "coString",
+        "unit": ""
+    },
     "no_prime_tower_retract_restart_extra": {
         "default_value": "0",
         "description": "When the prime tower is disabled, this additional length is added to the printer or filament extra length on restart after a material change. It has no effect when the prime tower is enabled.",

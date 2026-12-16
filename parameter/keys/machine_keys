@@ -20,6 +20,7 @@ change_filament_gcode
 change_extrusion_role_gcode
 printer_model
 printer_variant
+multi_diameter_base_variant
 support_filament_nozzle_mapping
 printable_height
 extruder_clearance_radius
