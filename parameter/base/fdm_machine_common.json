@@ -245,6 +245,22 @@
         "type": "coPoint",
         "unit": "mm"
     },
+    "bed_temperature_mode": {
+        "default_value": "use_first_material",
+        "description": "Choose how to pick bed temperature for multi-material prints.",
+        "enabled": "true",
+        "label": "Bed Temperature Mode",
+        "options": {
+            "use_max_temperature": "Use max of all materials",
+            "use_first_material": "Use first material"
+        },
+        "settable_globally": "true",
+        "settable_per_extruder": "false",
+        "settable_per_mesh": "false",
+        "settable_per_meshgroup": "false",
+        "type": "coEnum",
+        "unit": ""
+    },
     "before_layer_change_gcode": {
         "default_value": "",
         "description": "This G-code is inserted at every layer change before lifting z",
@@ -1397,7 +1413,8 @@
         "label": "",
         "options": {
             "Direct Drive": "Direct Drive",
-            "Bowden": "Bowden"
+            "Bowden": "Bowden",
+            "Direct Drive 4IN1": "Direct Drive 4IN1"
         },
         "settable_globally": "true",
         "settable_per_extruder": "false",
@@ -1831,6 +1848,18 @@
         "description": "You can put your notes regarding the filament here.",
         "enabled": "true",
         "label": "Filament notes",
+        "settable_globally": "true",
+        "settable_per_extruder": "false",
+        "settable_per_mesh": "false",
+        "settable_per_meshgroup": "false",
+        "type": "coStrings",
+        "unit": ""
+    },
+    "filament_nozzle_type": {
+        "default_value": "\"\"",
+        "description": "Identifies the physical nozzle topology used by each filament preset row.",
+        "enabled": "true",
+        "label": "Filament nozzle type",
         "settable_globally": "true",
         "settable_per_extruder": "false",
         "settable_per_mesh": "false",
@@ -4178,6 +4207,24 @@
         "type": "coInts",
         "unit": ""
     },
+    "nozzle_variant_volume_types": {
+        "default_value": "Standard",
+        "description": "",
+        "enabled": "true",
+        "label": "",
+        "options": {
+            "Standard": "Standard",
+            "High Flow": "High Flow",
+            "Hybrid": "Hybrid",
+            "TPU High Flow": "TPU High Flow"
+        },
+        "settable_globally": "false",
+        "settable_per_extruder": "false",
+        "settable_per_mesh": "false",
+        "settable_per_meshgroup": "false",
+        "type": "coEnums",
+        "unit": ""
+    },
     "nozzle_volume": {
         "default_value": "0",
         "description": "Volume of nozzle between the cutter and the end of nozzle",
@@ -4776,6 +4823,18 @@
         "type": "coString",
         "unit": ""
     },
+    "print_nozzle_type": {
+        "default_value": "\"\"",
+        "description": "Identifies the physical nozzle topology used by each process preset row.",
+        "enabled": "true",
+        "label": "Process nozzle type",
+        "settable_globally": "true",
+        "settable_per_extruder": "true",
+        "settable_per_mesh": "false",
+        "settable_per_meshgroup": "false",
+        "type": "coStrings",
+        "unit": ""
+    },
     "print_nozzle_types": {
         "default_value": "",
         "description": "",
@@ -4880,6 +4939,18 @@
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "false",
         "type": "coString",
+        "unit": ""
+    },
+    "printer_nozzle_type": {
+        "default_value": "\"\"",
+        "description": "",
+        "enabled": "true",
+        "label": "",
+        "settable_globally": "true",
+        "settable_per_extruder": "false",
+        "settable_per_mesh": "false",
+        "settable_per_meshgroup": "false",
+        "type": "coStrings",
         "unit": ""
     },
     "printer_nozzle_types": {
@@ -6668,13 +6739,14 @@
         "unit": ""
     },
     "timelapse_type": {
-        "default_value": "0",
+        "default_value": "-1",
         "description": "If smooth or traditional mode is selected, a timelapse video will be generated for each print. After each layer is printed, a snapshot is taken with the chamber camera. All of these snapshots are composed into a timelapse video when printing completes. If smooth mode is selected, the toolhead will move to the excess chute after each layer is printed and then take a snapshot. Since the melt filament may leak from the nozzle during the process of taking a snapshot, prime tower is required for smooth mode to wipe nozzle.",
         "enabled": "true",
         "label": "Timelapse",
         "options": {
             "0": "Traditional",
-            "1": "Smooth"
+            "1": "Smooth",
+            "-1": "Close "
         },
         "settable_globally": "true",
         "settable_per_extruder": "true",
@@ -7175,6 +7247,18 @@
         "label": "Use relative E distances",
         "settable_globally": "true",
         "settable_per_extruder": "false",
+        "settable_per_mesh": "false",
+        "settable_per_meshgroup": "false",
+        "type": "coBool",
+        "unit": ""
+    },
+    "wait_for_temperature_after_toolchange": {
+        "default_value": "0",
+        "description": "Enable automatic nozzle temperature waiting after filament changes during multi-nozzle printing. Requires ooze prevention to be enabled. Disabled by default. Disabling ooze prevention or this option omits this automatic wait. Temperature commands in start and custom G-code are unaffected.",
+        "enabled": "true",
+        "label": "Wait for nozzle temperature after filament change",
+        "settable_globally": "true",
+        "settable_per_extruder": "true",
         "settable_per_mesh": "false",
         "settable_per_meshgroup": "false",
         "type": "coBool",
